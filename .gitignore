@@ -1,0 +1,12 @@
+*.tmp
+*.log
+
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+*.class
+target/
+bin/
