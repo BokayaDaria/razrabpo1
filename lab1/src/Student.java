@@ -1,3 +1,4 @@
+import java.util.ArrayList;
 import java.util.List;
 
 public class Student {
@@ -8,6 +9,7 @@ public class Student {
     public Student(String name, int id) {
         this.name = name;
         this.id = id;
+        this.courses = new ArrayList<>();
     }
 
     public String getName() { return name; }
@@ -16,5 +18,10 @@ public class Student {
     public void setId(int id) { this.id = id; }
     public List<Course> getCourses() { return courses; }
     public void setCourses(List<Course> courses) { this.courses = courses; }
-    public void addCourse(Course course) { if (courses != null) courses.add(course); }
+    public void addCourse(Course course) {
+        if (courses == null) courses = new ArrayList<>();
+        if (course != null && !courses.contains(course)) {
+            courses.add(course);
+        }
+    }
 }

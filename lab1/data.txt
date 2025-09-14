@@ -1,0 +1,10 @@
+# Курсы
+COURSE,1,Math
+STUDENT,илья,11,1
+COURSE,1,физмат
+COURSE,2,Физика
+STUDENT,Лена,1212,2
+STUDENT,Маша,1313,2
+COURSE,3,История
+# Студенты без курсов
+STUDENT,Егор,111,0
